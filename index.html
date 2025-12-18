@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+  * {
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top, #0f172a, #020617 70%);
+    color: #e5e7eb;
+    line-height: 1.7;
+  }
+
+  header {
+    padding: 80px 20px 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 25px;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 20px 50px rgba(56,189,248,0.35);
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 2.9rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+
+  header p {
+    margin-top: 10px;
+    color: #94a3b8;
+    font-size: 1.15rem;
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 18px;
+    background: rgba(2,6,23,0.75);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(148,163,184,0.15);
+    border-bottom: 1px solid rgba(148,163,184,0.15);
+  }
+
+  nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: #38bdf8;
+  }
+
+  nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #38bdf8;
+    left: 0;
+    bottom: -6px;
+    transition: width 0.3s ease;
+  }
+
+  nav a:hover::after {
+    width: 100%;
+  }
+
+  section {
+    padding: 90px 12%;
+    max-width: 1400px;
+    margin: auto;
+  }
+
+  h2 {
+    color: #38bdf8;
+    margin-bottom: 35px;
+    font-size: 2.2rem;
+    font-weight: 600;
+  }
+
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+  }
+
+  .card {
+    background: linear-gradient(180deg, #020617, #020617cc);
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.55);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 35px 70px rgba(0,0,0,0.7);
+  }
+
+  .card h3 {
+    margin-top: 0;
+    font-size: 1.4rem;
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 14px 22px;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #020617;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(56,189,248,0.6);
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+  }
+
+  ul li {
+    padding: 12px 0;
+    padding-left: 30px;
+    position: relative;
+    font-size: 1.05rem;
+  }
+
+  ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: #38bdf8;
+    font-size: 1.2rem;
+  }
+
+  footer {
+    text-align: center;
+    padding: 35px;
+    background: #020617;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(148,163,184,0.15);
+  }
+
+  @media (max-width: 768px) {
+    section { padding: 70px 7%; }
+    header h1 { font-size: 2.3rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="1.jpg" alt="Profile Picture" />
+  <h1>Joshua Matthew B. Agpalza</h1>
+  <p>Web Developer</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a passionate developer who builds web and system applications using JavaScript, HTML, CSS, PHP. I enjoy solving real‑world problems through code.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>BizConsult</h3>
+      <p>Online business consultation platform with scheduling and video calls.</p>
+      <button onclick="alert('Project details coming soon')">View</button>
+    </div>
+    <div class="card">
+      <h3>NeighborWatch</h3>
+      <p>Neighborhood safety alert system with real‑time notifications.</p>
+      <button onclick="alert('Project details coming soon')">View</button>
+    </div>
+    <div class="card">
+      <h3>Gamartisans</h3>
+      <p>Marketplace for handmade products with charity integration.</p>
+      <button onclick="alert('Project details coming soon')">View</button>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li>JavaScript</li>
+    <li>HTML & CSS</li>
+    <li>PHP</li>
+    <li>MySQL</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: joshuamatthewagpalza2@gmail.com</p>
+  <p>GitHub: github.com/JoshuaMatthewBAgpalza</p>
+</section>
+
+<footer>
+  © 2025 Joshua Matthew. All rights reserved.
+</footer>
+
+<script type="module">
+    import Chatbot from "https://cdn.jsdelivr.net/npm/flowise-embed/dist/web.js"
+    Chatbot.init({
+        chatflowid: "dac8f0a1-042c-4552-b350-db43bc45eedf",
+        apiHost: "https://cloud.flowiseai.com",
+    })
+</script>
+
+</body>
+</html>
